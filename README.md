@@ -4,45 +4,68 @@
 
 ### Hey, I'm Varun 👋
 
-CSE undergrad at SRMIST Ramapuram, Chennai. I solve DSA problems in C++ every day, and I'm curious about AI/ML.
+CSE undergrad at SRMIST Ramapuram, Chennai. I like C++, problem solving and maps, and I'm curious about AI/ML.
 
 ```cpp
-while (alive) {
-    Problem p = leetcode.daily();
+class Developer {
+public:
+    virtual void build(const string& idea) = 0;
+    virtual ~Developer() = default;
+};
 
-    while (!p.accepted()) {
-        think();
-        debug();
-        blame("the test cases");   // it was never the test cases
+class Varun : public Developer {
+    vector<string> bugs;
+
+public:
+    const string college = "SRMIST Ramapuram";
+    const vector<string> interests = {"C++", "Web Dev", "AI/ML", "Maps"};
+
+    void build(const string& idea) override {
+        bugs.push_back("works on my machine");
+        while (!bugs.empty()) bugs.pop_back();
+        cout << idea << " shipped!";
     }
-
-    streak++;
-}
+};
 ```
 
-### 🧰 My stack
+### What's on my stack
 
-| | |
-|---|---|
-| **Comfortable with** | C++ · Python · HTML · CSS · Git |
-| **Learning** | JavaScript · Google Earth Engine |
+<table>
+  <tr>
+    <th>Languages</th>
+    <th>Web</th>
+    <th>Tools</th>
+    <th>Geospatial</th>
+  </tr>
+  <tr>
+    <td align="center" nowrap>
+      <img src="./assets/tool-c.svg" width="48" height="48" alt="C" title="C" />
+      <img src="./assets/tool-cpp.svg" width="48" height="48" alt="C++" title="C++" />
+      <img src="./assets/tool-python.svg" width="48" height="48" alt="Python" title="Python" />
+    </td>
+    <td align="center" nowrap>
+      <img src="./assets/tool-html.svg" width="48" height="48" alt="HTML" title="HTML" />
+      <img src="./assets/tool-css.svg" width="48" height="48" alt="CSS" title="CSS" />
+      <img src="./assets/tool-javascript.svg" width="48" height="48" alt="JavaScript" title="JavaScript" />
+    </td>
+    <td align="center" nowrap>
+      <img src="./assets/tool-git.svg" width="48" height="48" alt="Git" title="Git" />
+      <img src="./assets/tool-github.svg" width="48" height="48" alt="GitHub" title="GitHub" />
+      <img src="./assets/tool-vscode.svg" width="48" height="48" alt="VS Code" title="VS Code" />
+    </td>
+    <td align="center" nowrap>
+      <img src="./assets/tool-earth-engine.svg" width="48" height="48" alt="Google Earth Engine" title="Google Earth Engine" />
+      <img src="./assets/tool-qgis.svg" width="48" height="48" alt="QGIS" title="QGIS" />
+      <img src="./assets/tool-earth-pro.svg" width="48" height="48" alt="Google Earth Pro" title="Google Earth Pro" />
+      <img src="./assets/tool-colab.svg" width="48" height="48" alt="Google Colab" title="Google Colab" />
+    </td>
+  </tr>
+</table>
 
-### 🧩 LeetCode
+### Say hi
 
-<p align="center">
-  <a href="https://leetcode.com/u/vtg__init/">
-    <img src="https://leetcard.jacoblin.cool/vtg__init?theme=light,dark&ext=heatmap" alt="My LeetCode stats (click to open my profile)" />
-  </a>
+<p>
+  <a href="https://www.linkedin.com/in/varuntg156/"><img src="./assets/link-linkedin.svg" width="48" height="48" alt="LinkedIn" title="LinkedIn" /></a>
+  <a href="https://leetcode.com/u/vtg__init/"><img src="./assets/link-leetcode.svg" width="48" height="48" alt="LeetCode" title="LeetCode" /></a>
+  <a href="mailto:varuntg156@gmail.com"><img src="./assets/link-email.svg" width="48" height="48" alt="Email" title="Email" /></a>
 </p>
-
-### 🐍 This snake eats my commits
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/StackVarun/StackVarun/output/snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/StackVarun/StackVarun/output/snake.svg" />
-  <img width="100%" alt="A snake eating my GitHub contribution graph" src="https://raw.githubusercontent.com/StackVarun/StackVarun/output/snake.svg" />
-</picture>
-
-### 📫 Say hi
-
-[LinkedIn](https://www.linkedin.com/in/varuntg156/) · [LeetCode](https://leetcode.com/u/vtg__init/) · [varuntg156@gmail.com](mailto:varuntg156@gmail.com)
